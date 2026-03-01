@@ -1,0 +1,16 @@
+{
+  "name": "sublime-lsp-typescript-rename-reproduction",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.ts"
+  },
+  "author": "Ivan Nikolić <niksy5@gmail.com> (https://ivannikolic.com/)",
+  "license": "MIT",
+  "type": "module",
+  "imports": {
+    "#internal/*": "./local/internal/*"
+  }
+}
